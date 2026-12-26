@@ -1,0 +1,40 @@
+# Render Blueprint for the Commerce API + MCP server. Steps: DEPLOYMENT.md.
+services:
+  - type: web
+    name: twiggy-api
+    runtime: node
+    region: singapore # cannot be changed after creation
+    plan: free # sleeps after 15 idle minutes; use a paid plan during judging
+    # --prod=false: NODE_ENV=production would otherwise skip the build tools
+    buildCommand: >-
+      npx --yes pnpm@10.12.1 install --frozen-lockfile --prod=false &&
+      npx --yes pnpm@10.12.1 --filter @twiggy/shared build &&
+      npx --yes pnpm@10.12.1 --filter @twiggy/api build
+    startCommand: node apps/api/dist/index.js
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass # waits for GitHub Actions
+    buildFilter:
+      paths:
+        - apps/api/**
+        - packages/shared/**
+        - package.json
+        - pnpm-lock.yaml
+        - pnpm-workspace.yaml
+        - tsconfig.base.json
+        - .node-version
+        - render.yaml
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL # Supabase session pooler string, not the direct db.<ref>.supabase.co one
+        sync: false
+      - key: CORS_ORIGIN # the Vercel URL, without a trailing slash
+        sync: false
+      - key: ENFORCE_OPEN_HOURS
+        value: "false"
+      # Left out on purpose:
+      #  EVAL_TOKEN_SECRET - setting it blocks public access to POST /api/eval/token
+      #  ALLOWED_HOSTS     - a wrong value makes /mcp answer 403; empty accepts any host
+      #  PORT              - Render sets it

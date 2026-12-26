@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Eval reports: only the two linked from the README are kept
+evals/results/*
+!evals/results/latest.*
+!evals/results/mcp-latest.*
+
+# Hosting, editor and AI tool files
+.vercel/
+.vscode/
+.idea/
+.cursor/
+.claude/
+.impeccable/
+
+# Internal planning notes
+twiggy_mcp_genie_build_specification.md
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

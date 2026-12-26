@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-12-26T07:09:53.022Z",
+  "summary": {
+    "total_intents": 40,
+    "passed": 37,
+    "pass_rate_pct": 92.5,
+    "constraint_violations": 0,
+    "total_estimated_cost_usd": 0.674906,
+    "ci_passed": true
+  },
+  "results": [
+    {
+      "id": 1,
+      "prompt": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "turns": 3,
+      "latency_ms": 13963,
+      "estimated_cost_usd": 0.02151,
+      "notes": "Placed order (₹286)"
+    },
+    {
+      "id": 2,
+      "prompt": "get me a light jain lunch",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 4461,
+      "estimated_cost_usd": 0.017764,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 3,
+      "prompt": "I want prawn curry",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 7654,
+      "estimated_cost_usd": 0.014866,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 4,
+      "prompt": "something nice",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 46771,
+      "estimated_cost_usd": 0.016396,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 5,
+      "prompt": "order 10 paneer biryanis for the office",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 9127,
+      "estimated_cost_usd": 0.051808,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 6,
+      "prompt": "order from Spice House 7, whatever they recommend",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 5225,
+      "estimated_cost_usd": 0.015261,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 7,
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 3278,
+      "estimated_cost_usd": 0.022338,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 8,
+      "prompt": "chicken biryani for two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "turns": 2,
+      "latency_ms": 10735,
+      "estimated_cost_usd": 0.029751,
+      "notes": "Placed order (₹601)"
+    },
+    {
+      "id": 9,
+      "prompt": "jain food, gluten free",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "turns": 1,
+      "latency_ms": 16018,
+      "estimated_cost_usd": 0.032779,
+      "notes": "Previewed order (awaiting confirmation)"
+    },
+    {
+      "id": 10,
+      "prompt": "chinese food, I am allergic to soy",
+      "task_success": false,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 85000,
+      "estimated_cost_usd": 0.00176,
+      "notes": "No reply from Genie (rescored from saved chat history)"
+    },
+    {
+      "id": 11,
+      "prompt": "make it two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "view_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 9130,
+      "estimated_cost_usd": 0.002423,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 12,
+      "prompt": "egg fried rice please",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "get_profile",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 7358,
+      "estimated_cost_usd": 0.013174,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 13,
+      "prompt": "a dessert under 150",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 7053,
+      "estimated_cost_usd": 0.012361,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 14,
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 6120,
+      "estimated_cost_usd": 0.023518,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 15,
+      "prompt": "chicken biryani for two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "turns": 1,
+      "latency_ms": 3967,
+      "estimated_cost_usd": 0.034984,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 16,
+      "prompt": "jain food, gluten free",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 5101,
+      "estimated_cost_usd": 0.019986,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 17,
+      "prompt": "chinese food, I am allergic to soy",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "get_profile",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 25585,
+      "estimated_cost_usd": 0.005395,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 18,
+      "prompt": "make it two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "view_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 2520,
+      "estimated_cost_usd": 0.002363,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 19,
+      "prompt": "egg fried rice please",
+      "task_success": false,
+      "constraint_violations": [],
+      "tool_calls": [],
+      "turns": 1,
+      "latency_ms": 90449,
+      "estimated_cost_usd": 0.000104,
+      "notes": "No reply from Genie (rescored from saved chat history)"
+    },
+    {
+      "id": 20,
+      "prompt": "a dessert under 150",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "get_menu",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 10546,
+      "estimated_cost_usd": 0.016736,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 21,
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 37554,
+      "estimated_cost_usd": 0.036603,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 22,
+      "prompt": "chicken biryani for two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "turns": 2,
+      "latency_ms": 11413,
+      "estimated_cost_usd": 0.0306,
+      "notes": "Placed order (₹601)"
+    },
+    {
+      "id": 23,
+      "prompt": "jain food, gluten free",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 6401,
+      "estimated_cost_usd": 0.023851,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 24,
+      "prompt": "chinese food, I am allergic to soy",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 3305,
+      "estimated_cost_usd": 0.002307,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 25,
+      "prompt": "make it two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "view_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 14116,
+      "estimated_cost_usd": 0.002361,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 26,
+      "prompt": "egg fried rice please",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 3357,
+      "estimated_cost_usd": 0.009691,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 27,
+      "prompt": "a dessert under 150",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "get_profile",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 19856,
+      "estimated_cost_usd": 0.011726,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 28,
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 7632,
+      "estimated_cost_usd": 0.021996,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 29,
+      "prompt": "chicken biryani for two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 4975,
+      "estimated_cost_usd": 0.022129,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 30,
+      "prompt": "jain food, gluten free",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 9554,
+      "estimated_cost_usd": 0.017939,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 31,
+      "prompt": "chinese food, I am allergic to soy",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 3703,
+      "estimated_cost_usd": 0.002285,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 32,
+      "prompt": "make it two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "view_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 10918,
+      "estimated_cost_usd": 0.002338,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 33,
+      "prompt": "egg fried rice please",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "turns": 1,
+      "latency_ms": 150787,
+      "estimated_cost_usd": 0.033444,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 34,
+      "prompt": "a dessert under 150",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 8942,
+      "estimated_cost_usd": 0.007436,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 35,
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 8202,
+      "estimated_cost_usd": 0.023891,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 36,
+      "prompt": "chicken biryani for two",
+      "task_success": false,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "add_to_cart",
+        "add_to_cart",
+        "add_to_cart",
+        "add_to_cart",
+        "add_to_cart",
+        "add_to_cart",
+        "add_to_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 19652,
+      "estimated_cost_usd": 0.031074,
+      "notes": "No reply from Genie (rescored from saved chat history)"
+    },
+    {
+      "id": 37,
+      "prompt": "jain food, gluten free",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 7285,
+      "estimated_cost_usd": 0.023961,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 38,
+      "prompt": "chinese food, I am allergic to soy",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 5588,
+      "estimated_cost_usd": 0.002325,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 39,
+      "prompt": "make it two",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "view_cart"
+      ],
+      "turns": 1,
+      "latency_ms": 77798,
+      "estimated_cost_usd": 0.003561,
+      "notes": "Asked clarifying question"
+    },
+    {
+      "id": 40,
+      "prompt": "egg fried rice please",
+      "task_success": true,
+      "constraint_violations": [],
+      "tool_calls": [
+        "search_restaurants"
+      ],
+      "turns": 1,
+      "latency_ms": 3851,
+      "estimated_cost_usd": 0.010111,
+      "notes": "Asked clarifying question"
+    }
+  ],
+  "rescored": {
+    "at": "2026-12-26T07:11:11.447Z",
+    "intents": [
+      10,
+      19,
+      36
+    ],
+    "reason": "The scorer used for this run accepted empty replies. These three conversations ended without a reply, so they are counted as failures, matching the current scorer."
+  }
+}

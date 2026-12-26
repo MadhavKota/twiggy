@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797915135350,
+      "tag": "0000_next_blink",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798264082771,
+      "tag": "0001_previous_eternity",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798265033386,
+      "tag": "0002_data_fidelity_and_stage_timestamps",
+      "breakpoints": true
+    }
+  ]
+}

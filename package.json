@@ -1,0 +1,33 @@
+{
+  "name": "twiggy-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Twiggy — AI-Native Food Delivery Platform (Commerce API, MCP Server & Genie Agent)",
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @twiggy/shared build && concurrently -k -n api,web -c cyan,magenta \"pnpm --filter @twiggy/api dev\" \"pnpm --filter @twiggy/web dev\"",
+    "build": "pnpm --filter @twiggy/shared build && pnpm --filter @twiggy/api build && pnpm --filter @twiggy/web build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "pnpm --filter @twiggy/shared test && pnpm --filter @twiggy/api test && vitest run --dir evals",
+    "db:generate": "pnpm --filter @twiggy/api db:generate",
+    "db:migrate": "pnpm --filter @twiggy/api db:migrate",
+    "seed": "pnpm --filter @twiggy/api seed",
+    "eval": "tsx evals/run-evals.ts",
+    "eval:mcp": "tsx evals/run-mcp-evals.ts",
+    "eval:cleanup": "pnpm --filter @twiggy/api eval:cleanup"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.1",
+    "@types/node": "^22.15.3",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.25.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.31.1",
+    "vitest": "^3.1.3"
+  }
+}
