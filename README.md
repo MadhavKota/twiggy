@@ -61,10 +61,10 @@ To host it, follow [DEPLOYMENT.md](DEPLOYMENT.md).
 
 ## Get a test token
 
-Each token belongs to one user. This call creates a new test user with the profile you send. For the hosted server, replace `http://localhost:4000` with `https://twiggy-api-rmk5.onrender.com`.
+Each token belongs to one user. This call creates a new test user with the profile you send.
 
 ```bash
-curl -X POST http://localhost:4000/api/eval/token \
+curl -X POST https://twiggy-api-rmk5.onrender.com/api/eval/token \
   -H "Content-Type: application/json" \
   -d '{"diet": "jain", "allergens": ["peanut", "dairy"], "city": "Bengaluru", "budget": 500}'
 ```
@@ -94,7 +94,7 @@ Tokens last 24 hours.
 
 ## Connect an MCP client
 
-**MCP Inspector:** choose **Streamable HTTP**, enter `http://localhost:4000/mcp`, and add the header `Authorization: Bearer <token>`.
+**MCP Inspector:** choose **Streamable HTTP**, enter `https://twiggy-api-rmk5.onrender.com/mcp`, and add the header `Authorization: Bearer <token>`.
 
 **Cursor** (`.cursor/mcp.json`):
 
@@ -102,7 +102,7 @@ Tokens last 24 hours.
 {
   "mcpServers": {
     "twiggy": {
-      "url": "http://localhost:4000/mcp",
+      "url": "https://twiggy-api-rmk5.onrender.com/mcp",
       "headers": { "Authorization": "Bearer <token>" }
     }
   }
@@ -119,7 +119,7 @@ Tokens last 24 hours.
       "args": [
         "-y",
         "mcp-remote",
-        "http://localhost:4000/mcp",
+        "https://twiggy-api-rmk5.onrender.com/mcp",
         "--header",
         "Authorization:${AUTH_HEADER}"
       ],
