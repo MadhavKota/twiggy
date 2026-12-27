@@ -36,7 +36,7 @@ If this database is not set up yet, put that string in `apps/api/.env` and run `
 
 `JWT_SECRET` is generated for you. Do not set `EVAL_TOKEN_SECRET` or `ALLOWED_HOSTS` while the project is being judged: the first blocks the public test-token endpoint, and a wrong value in the second makes `/mcp` answer 403.
 
-The free plan sleeps after 15 idle minutes and takes about a minute to wake. Requests fail or time out until then, so switch to a paid plan during judging.
+The free plan sleeps after 15 idle minutes and takes about a minute to wake. To prevent that, the API requests its own `/ping` every 10 minutes (`apps/api/src/services/keepAlive.ts`). This uses about 744 of the 750 free instance hours Render gives a workspace each month, so do not run a second free service in the same workspace. The free plan can still restart the API at any time; a paid plan is safer during judging.
 
 ## 4. Deploy the web app on Vercel
 

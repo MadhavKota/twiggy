@@ -3,6 +3,11 @@ import { pingDb } from "../db/client.js";
 
 export const healthRouter: Router = Router();
 
+// Keep-alive target: no database work, no body.
+healthRouter.get("/ping", (_req, res) => {
+  res.status(204).end();
+});
+
 healthRouter.get("/health", async (_req, res) => {
   try {
     await pingDb();

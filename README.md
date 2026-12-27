@@ -6,11 +6,11 @@ Allergen, diet and checkout rules are enforced in server code, so neither the AI
 
 ## Live URLs
 
-|              |               |
-| :----------- | :------------ |
-| Web app      | _to be added_ |
-| MCP endpoint | _to be added_ |
-| Test tokens  | _to be added_ |
+|              |                                                                                                  |
+| :----------- | :----------------------------------------------------------------------------------------------- |
+| Web app      | <https://twiggy-henna.vercel.app>                                                                |
+| MCP endpoint | `https://twiggy-api-rmk5.onrender.com/mcp`                                                       |
+| Test tokens  | `POST https://twiggy-api-rmk5.onrender.com/api/eval/token` ([how to get one](#get-a-test-token)) |
 
 ## What's inside
 
@@ -61,7 +61,7 @@ To host it, follow [DEPLOYMENT.md](DEPLOYMENT.md).
 
 ## Get a test token
 
-Each token belongs to one user. This call creates a new test user with the profile you send. For the hosted server, replace `http://localhost:4000` with its URL.
+Each token belongs to one user. This call creates a new test user with the profile you send. For the hosted server, replace `http://localhost:4000` with `https://twiggy-api-rmk5.onrender.com`.
 
 ```bash
 curl -X POST http://localhost:4000/api/eval/token \
@@ -179,4 +179,4 @@ pnpm typecheck
 pnpm test
 ```
 
-The 163 tests need no database or API key. They cover the guardrails, the checkout guard, search, order tracking, order memory, the MCP tool schemas and the eval scorer.
+The 166 tests need no database or API key. They cover the guardrails, the checkout guard, search, order tracking, order memory, the MCP tool schemas and the eval scorer.

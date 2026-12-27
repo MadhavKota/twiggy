@@ -9,6 +9,7 @@ import { evalTokenRouter } from "./routes/evalToken.js";
 import { healthRouter } from "./routes/health.js";
 import { mcpRouter } from "./routes/mcp.js";
 import { GuardrailError } from "./services/guardrails.js";
+import { startKeepAlive } from "./services/keepAlive.js";
 import { startOrderSimulatorWorker } from "./services/simulator.js";
 
 const env = getEnv();
@@ -102,6 +103,7 @@ app.use((err: unknown, req: Request, res: Response, _next: NextFunction) => {
 });
 
 const stopSimulatorWorker = startOrderSimulatorWorker();
+const stopKeepAlive = startKeepAlive();
 
 const server = app.listen(env.PORT, () => {
   console.log(`[twiggy-api] Listening on http://localhost:${env.PORT} (${env.NODE_ENV})`);
@@ -115,6 +117,7 @@ const server = app.listen(env.PORT, () => {
 function shutdown(signal: string) {
   console.log(`[twiggy-api] Received ${signal}, shutting down...`);
   stopSimulatorWorker();
+  stopKeepAlive();
   closeAllOrderStreams();
   server.close(async () => {
     await closeDb().catch(() => undefined);
