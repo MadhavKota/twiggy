@@ -10,6 +10,7 @@ import {
   type Diet,
   type UserProfileDTO,
 } from "@twiggy/shared";
+import { ConnectAppSection } from "@/components/ConnectAppSection";
 
 interface ProfileDrawerProps {
   open: boolean;
@@ -121,6 +122,8 @@ export function ProfileDrawer({ open, profile, onClose, onSave }: ProfileDrawerP
         </header>
 
         <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto px-5 py-4 space-y-4">
+          <ConnectAppSection />
+
           {error && (
             <p className="rounded-lg border border-[#fecaca] bg-[#fef2f2] px-3 py-2 text-xs text-[#b91c1c]">
               {error}

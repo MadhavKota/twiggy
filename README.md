@@ -88,7 +88,9 @@ The response is `{"token": "..."}`.
 | `allergens` | Optional: `peanut`, `tree_nut`, `dairy`, `gluten`, `soy`, `egg`, `fish`, `shellfish`, `sesame`, `mustard` |
 | `budget`    | Optional, in rupees. Defaults to 500                                                                      |
 
-Tokens last 24 hours. To use a real account instead, sign up in the web app and send your email and password to `POST /api/auth/login`; its token works the same way.
+Tokens last 24 hours.
+
+**To use a real account instead,** log in to the web app, open your profile and expand **Connect Claude, Cursor or MCP Inspector**. It copies your token, or a ready-made Claude Desktop or Cursor config with the token filled in. `POST /api/auth/login` with your email and password returns the same kind of token.
 
 ## Connect an MCP client
 
