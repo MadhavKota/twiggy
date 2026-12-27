@@ -74,7 +74,7 @@ curl -X POST https://twiggy-api-rmk5.onrender.com/api/eval/token \
 
 ```powershell
 $body = '{"diet":"jain","allergens":["peanut","dairy"],"city":"Bengaluru","budget":500}'
-(Invoke-RestMethod -Method Post -Uri http://localhost:4000/api/eval/token -ContentType "application/json" -Body $body).token
+(Invoke-RestMethod -Method Post -Uri https://twiggy-api-rmk5.onrender.com/api/eval/token -ContentType "application/json" -Body $body).token
 ```
 
 </details>
